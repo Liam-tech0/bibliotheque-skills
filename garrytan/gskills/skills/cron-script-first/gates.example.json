@@ -1,0 +1,15 @@
+{
+  "gates": {
+    "inbox-sweep": {
+      "command": [
+        "/usr/local/bin/node",
+        "/path/to/your-project/jobs/inbox-sweep.mjs",
+        "--dry-run",
+        "--count"
+      ],
+      "cwd": "/path/to/your-project",
+      "parse": "count",
+      "timeoutSeconds": 20
+    }
+  }
+}
