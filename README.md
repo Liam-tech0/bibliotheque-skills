@@ -1,0 +1,114 @@
+# Bibliothèque de skills
+
+**Je n'ai créé aucun de ces skills.** Je les ai trouvés sur GitHub et rangés ici. Chaque créateur est cité, avec le lien vers son dépôt. Si un skill te sert, va mettre une étoile chez la personne qui l'a écrit.
+
+Un skill est un mode d'emploi que Claude Code, Codex ou un autre assistant lit pour bien faire une tâche. Un agent est un rôle prêt à l'emploi, avec ses consignes.
+
+- 1 078 skills et 555 agents ou commandes, tirés de 81 dépôts : le [catalogue](catalogue/README.md) les liste un par un
+- 32 projets cités en lien seulement, parce que leur licence, leur taille ou leur format ne permet pas une copie propre : [LIENS.md](LIENS.md)
+
+## Trouver l'origine d'un skill
+
+Chaque dossier contient un `SOURCE.md` : créateur, compte GitHub, lien exact, numéro de commit, licence, date et modifications. La licence d'origine est à la racine du dossier de chaque dépôt.
+
+Les fichiers sont ceux des auteurs, sans changement de contenu. Seuls certains noms changent, pour qu'un assistant ne les charge pas tout seul : un nom qui commence par un point commence ici par `dot-` (`.claude` devient `dot-claude`), et `CLAUDE.md` ou `AGENTS.md` devient `CLAUDE.source.md` ou `AGENTS.source.md`. Les images, les gros fichiers et la plupart des tests restent chez l'auteur. Un skill qui en dépend s'installe mieux depuis son dépôt d'origine.
+
+## Avant d'utiliser un skill
+
+Je n'ai pas testé ces skills. Ils sont lus par ton assistant et certains contiennent des scripts. Lis le fichier `SKILL.md` et les scripts avant de t'en servir, et ne mets jamais une clé dans ces fichiers.
+
+J'ai retiré les outils que j'ai repérés qui se cachent des protections des sites, reprennent les cookies du navigateur ou montent des fiches sur des personnes. S'il en reste, dis-le-moi.
+
+## Les dépôts
+
+| Dépôt d'origine | À quoi ça sert | Créateur | Skills | Agents | Licence |
+|---|---|---|---:|---:|---|
+| [gquthier/autonomous-ad-publishing](https://github.com/gquthier/autonomous-ad-publishing) ([copie](gquthier/autonomous-ad-publishing/)) | Préparer une campagne Meta, créée en pause | Gauthier Thiry | 1 |  | MIT |
+| [gquthier/autonomous-agent-design](https://github.com/gquthier/autonomous-agent-design) ([copie](gquthier/autonomous-agent-design/)) | Écrire la consigne d’un agent qui reste sur sa tâche | Gauthier Thiry | 1 |  | MIT |
+| [gquthier/autonomous-client-onboarding](https://github.com/gquthier/autonomous-client-onboarding) ([copie](gquthier/autonomous-client-onboarding/)) | Accueillir un client, du paiement au premier rendez-vous | Gauthier Thiry | 1 |  | MIT |
+| [gquthier/autonomous-learning-os](https://github.com/gquthier/autonomous-learning-os) ([copie](gquthier/autonomous-learning-os/)) | Construire un tableau de bord pour apprendre un sujet | Gauthier Thiry | 1 |  | MIT |
+| [gquthier/autonomous-market-research](https://github.com/gquthier/autonomous-market-research) ([copie](gquthier/autonomous-market-research/)) | Étudier un marché avant de faire de la publicité | Gauthier Thiry | 1 |  | MIT |
+| [gquthier/autonomous-quiz-funnels](https://github.com/gquthier/autonomous-quiz-funnels) ([copie](gquthier/autonomous-quiz-funnels/)) | Construire un quiz qui mène à une offre | Gauthier Thiry | 1 |  | MIT |
+| [gquthier/autonomous-sales-dashboard-sheet](https://github.com/gquthier/autonomous-sales-dashboard-sheet) ([copie](gquthier/autonomous-sales-dashboard-sheet/)) | Tableau de pilotage des ventes dans une feuille de calcul | Gauthier Thiry | 1 |  | MIT |
+| [gquthier/autonomous-sales-tracking-sheet](https://github.com/gquthier/autonomous-sales-tracking-sheet) ([copie](gquthier/autonomous-sales-tracking-sheet/)) | Suivi des rendez-vous de vente dans une feuille de calcul | Gauthier Thiry | 1 |  | MIT |
+| [gquthier/autonomous-shortform-facecam-editing](https://github.com/gquthier/autonomous-shortform-facecam-editing) ([copie](gquthier/autonomous-shortform-facecam-editing/)) | Transformer une vidéo face caméra en publicité animée | Gauthier Thiry | 1 |  | MIT |
+| [gquthier/autonomous-sop-video](https://github.com/gquthier/autonomous-sop-video) ([copie](gquthier/autonomous-sop-video/)) | Faire un tutoriel vidéo à partir de captures d’écran | Gauthier Thiry | 1 |  | MIT |
+| [gquthier/autonomous-story-sequences](https://github.com/gquthier/autonomous-story-sequences) ([copie](gquthier/autonomous-story-sequences/)) | Écrire une suite de stories Instagram | Gauthier Thiry | 1 |  | MIT |
+| [gquthier/autonomous-vsl-cut-edit](https://github.com/gquthier/autonomous-vsl-cut-edit) ([copie](gquthier/autonomous-vsl-cut-edit/)) | Couper les reprises et les silences d’une vidéo face caméra | Gauthier Thiry | 1 |  | MIT |
+| [gquthier/claude-setup](https://github.com/gquthier/claude-setup) ([copie](gquthier/claude-setup/)) | Première installation de Claude Code | Gauthier Thiry | 1 |  | MIT |
+| [gquthier/CLAWG](https://github.com/gquthier/CLAWG) ([copie](gquthier/CLAWG/)) | Skills d’un assistant : notes, GitHub, bureautique, recherche | Nous Research et ses contributeurs, repris par Gauthier Thiry | 39 |  | MIT |
+| [gquthier/company-os](https://github.com/gquthier/company-os) ([copie](gquthier/company-os/)) | Mémoire et règles communes pour une équipe d’agents | Gauthier Thiry | 1 |  | MIT |
+| [gquthier/indepth-deepsearch](https://github.com/gquthier/indepth-deepsearch) ([copie](gquthier/indepth-deepsearch/)) | Étude de marché où chaque affirmation indique sa preuve | Gauthier Thiry | 12 |  | MIT |
+| [gquthier/leadfactory-os](https://github.com/gquthier/leadfactory-os) ([copie](gquthier/leadfactory-os/)) | Méthodes d’agence : offres, publicités, vidéos, suivi client | tarsluna et Gauthier Thiry | 38 |  | MIT |
+| [gquthier/shorts-factory](https://github.com/gquthier/shorts-factory) ([copie](gquthier/shorts-factory/)) | Modes d’emploi de l’application Shorts Factory | Gauthier Thiry | 9 |  | MIT |
+| [51bodila/chatgpt-media-buyer](https://github.com/51bodila/chatgpt-media-buyer) ([copie](51bodila/chatgpt-media-buyer/)) | Préparer et suivre des publicités Meta à partir d’un export | bodila | 8 |  | MIT |
+| [AgriciDaniel/ace-claude-code](https://github.com/AgriciDaniel/ace-claude-code) ([copie](AgriciDaniel/ace-claude-code/)) | Faire travailler plusieurs agents en parallèle dans Claude Code | Daniel Agrici | 1 |  | MIT |
+| [AgriciDaniel/agentic-habits](https://github.com/AgriciDaniel/agentic-habits) ([copie](AgriciDaniel/agentic-habits/)) | Donner de bonnes habitudes à un agent : règles, contrôles automatiques | Daniel Agrici | 1 | 1 | MIT |
+| [AgriciDaniel/all-profile](https://github.com/AgriciDaniel/all-profile) ([copie](AgriciDaniel/all-profile/)) | Relire et réécrire ses profils et bios sur les réseaux | Daniel Agrici | 1 |  | MIT |
+| [AgriciDaniel/anti-slop](https://github.com/AgriciDaniel/anti-slop) ([copie](AgriciDaniel/anti-slop/)) | Repérer les défauts des textes et du code écrits avec une IA | Daniel Agrici | 5 | 2 | Apache-2.0 |
+| [AgriciDaniel/banana-claude](https://github.com/AgriciDaniel/banana-claude) ([copie](AgriciDaniel/banana-claude/)) | Créer des images avec Gemini | Daniel Agrici | 1 | 2 | MIT |
+| [AgriciDaniel/best-practices](https://github.com/AgriciDaniel/best-practices) ([copie](AgriciDaniel/best-practices/)) | Une base courte de bonnes pratiques avant de livrer du code | Daniel Agrici | 1 |  | MIT |
+| [AgriciDaniel/chatgpt-seo](https://github.com/AgriciDaniel/chatgpt-seo) ([copie](AgriciDaniel/chatgpt-seo/)) | Améliorer le référencement d’une page depuis ChatGPT | Daniel Agrici | 27 |  | MIT, en partie CC BY 4.0 (voir NOTICE.md) |
+| [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) ([copie](AgriciDaniel/claude-ads/)) | Gérer des publicités sur douze plateformes | Daniel Agrici | 34 | 6 | MIT |
+| [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog) ([copie](AgriciDaniel/claude-blog/)) | Écrire, relire et mettre à jour des articles de blog | Daniel Agrici | 31 | 5 | MIT |
+| [AgriciDaniel/claude-canvas](https://github.com/AgriciDaniel/claude-canvas) ([copie](AgriciDaniel/claude-canvas/)) | Créer des schémas et présentations dans Obsidian Canvas | Daniel Agrici | 8 | 4 | MIT |
+| [AgriciDaniel/claude-code-essentials-vs-code](https://github.com/AgriciDaniel/claude-code-essentials-vs-code) ([copie](AgriciDaniel/claude-code-essentials-vs-code/)) | Démarrer avec Claude Code dans VS Code | Daniel Agrici | 3 | 9 | MIT |
+| [AgriciDaniel/claude-email](https://github.com/AgriciDaniel/claude-email) ([copie](AgriciDaniel/claude-email/)) | Trier, écrire et vérifier des e-mails | Daniel Agrici | 7 | 4 | MIT |
+| [AgriciDaniel/claude-gif](https://github.com/AgriciDaniel/claude-gif) ([copie](AgriciDaniel/claude-gif/)) | Fabriquer des GIF | Daniel Agrici | 6 |  | MIT |
+| [AgriciDaniel/claude-music](https://github.com/AgriciDaniel/claude-music) ([copie](AgriciDaniel/claude-music/)) | Créer de la musique avec ACE-Step | Daniel Agrici | 12 |  | MIT |
+| [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) ([copie](AgriciDaniel/claude-obsidian/)) | Tenir une base de notes Obsidian qui se range seule | Daniel Agrici | 15 | 3 | MIT |
+| [AgriciDaniel/claude-prompts](https://github.com/AgriciDaniel/claude-prompts) ([copie](AgriciDaniel/claude-prompts/)) | Chercher et construire des consignes pour IA | Daniel Agrici | 5 |  | MIT |
+| [AgriciDaniel/claude-repurpose](https://github.com/AgriciDaniel/claude-repurpose) ([copie](AgriciDaniel/claude-repurpose/)) | Transformer un contenu en plusieurs publications | Daniel Agrici | 21 | 6 | MIT |
+| [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) ([copie](AgriciDaniel/claude-seo/)) | Référencement complet : technique, contenu, données structurées | Daniel Agrici et contributeurs | 33 | 21 | MIT |
+| [AgriciDaniel/claude-shorts](https://github.com/AgriciDaniel/claude-shorts) ([copie](AgriciDaniel/claude-shorts/)) | Tirer des vidéos courtes d’une vidéo longue | Daniel Agrici | 1 |  | MIT |
+| [AgriciDaniel/claude-video](https://github.com/AgriciDaniel/claude-video) ([copie](AgriciDaniel/claude-video/)) | Monter, sous-titrer et analyser des vidéos | Daniel Agrici | 16 | 3 | MIT |
+| [AgriciDaniel/claude-youtube](https://github.com/AgriciDaniel/claude-youtube) ([copie](AgriciDaniel/claude-youtube/)) | Aider une chaîne YouTube : titres, miniatures, scripts | Daniel Agrici | 1 |  | MIT |
+| [AgriciDaniel/gatekeeper](https://github.com/AgriciDaniel/gatekeeper) ([copie](AgriciDaniel/gatekeeper/)) | Envoyer chaque demande au bon agent (utilise un service extérieur) | Daniel Agrici | 1 |  | MIT |
+| [AgriciDaniel/lipnardo](https://github.com/AgriciDaniel/lipnardo) ([copie](AgriciDaniel/lipnardo/)) | Générer des vidéos avec avatar HeyGen | Daniel Agrici | 1 |  | MIT |
+| [AgriciDaniel/plan-gate](https://github.com/AgriciDaniel/plan-gate) ([copie](AgriciDaniel/plan-gate/)) | Faire valider un plan avant que l’agent puisse écrire | Daniel Agrici | 1 | 1 | MIT |
+| [AgriciDaniel/planckatron-claude-code](https://github.com/AgriciDaniel/planckatron-claude-code) ([copie](AgriciDaniel/planckatron-claude-code/)) | Répartir un projet entre plusieurs agents sans conflit | Daniel Agrici | 1 |  | MIT |
+| [AgriciDaniel/pya](https://github.com/AgriciDaniel/pya) ([copie](AgriciDaniel/pya/)) | Audit de sécurité d’un projet avec plusieurs agents | Daniel Agrici | 1 | 10 | MIT |
+| [AgriciDaniel/seo-os](https://github.com/AgriciDaniel/seo-os) ([copie](AgriciDaniel/seo-os/)) | Bureau local pour une agence de référencement | Daniel Agrici | 1 |  | AGPL-3.0 |
+| [AgriciDaniel/skill-forge](https://github.com/AgriciDaniel/skill-forge) ([copie](AgriciDaniel/skill-forge/)) | Concevoir, tester et publier des skills | Daniel Agrici | 9 | 8 | MIT |
+| [AgriciDaniel/web-mcp](https://github.com/AgriciDaniel/web-mcp) ([copie](AgriciDaniel/web-mcp/)) | Décider si un site doit proposer des outils aux agents IA | Daniel Agrici | 1 |  | MIT |
+| [AgriciDaniel/you2betoblog](https://github.com/AgriciDaniel/you2betoblog) ([copie](AgriciDaniel/you2betoblog/)) | Transformer une vidéo YouTube en article | Daniel Agrici | 1 | 2 | MIT |
+| [AgriciDaniel/youtube-scout](https://github.com/AgriciDaniel/youtube-scout) ([copie](AgriciDaniel/youtube-scout/)) | Rechercher et classer des vidéos YouTube sur un sujet | Daniel Agrici | 1 |  | MIT |
+| [alibaba/page-agent](https://github.com/alibaba/page-agent) ([copie](alibaba/page-agent/)) | Skills du projet Page Agent, qui pilote une page web | Alibaba | 5 |  | MIT |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) ([copie](coreyhaines31/marketingskills/)) | Marketing : textes, lancement, e-mails, référencement, inscription | Corey Haines | 53 |  | MIT |
+| [elie222/rakazo](https://github.com/elie222/rakazo) ([copie](elie222/rakazo/)) | Méthodes de travail du projet Rakazo : interface, tests, versions | Elie Steinbock | 7 |  | Apache-2.0 |
+| [garrytan/gbrain](https://github.com/garrytan/gbrain) ([copie](garrytan/gbrain/)) | Mémoire et base de connaissances pour agents | Garry Tan | 82 |  | MIT |
+| [garrytan/gskills](https://github.com/garrytan/gskills) ([copie](garrytan/gskills/)) | Skills personnels variés : recherche, documents, conception, vérification | Garry Tan | 164 |  | MIT |
+| [garrytan/gstack](https://github.com/garrytan/gstack) ([copie](garrytan/gstack/)) | Livrer du code fiable : relecture, tests, mise en ligne | Garry Tan | 70 |  | MIT |
+| [garrytan/resend_robot](https://github.com/garrytan/resend_robot) ([copie](garrytan/resend_robot/)) | Travailler avec les e-mails Resend dans Rails | Garry Tan | 2 |  | MIT |
+| [Grominet95/jarvis-OS](https://github.com/Grominet95/jarvis-OS) ([copie](Grominet95/jarvis-OS/)) | Skill tiré d’un assistant personnel | Barth | 1 |  | AGPL-3.0 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ([copie](heygen-com/hyperframes/)) | Créer des vidéos à partir de HTML | HeyGen | 16 |  | Apache-2.0 |
+| [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) ([copie](higgsfield-ai/skills/)) | Images et vidéos avec le service payant Higgsfield | Higgsfield AI | 9 |  | MIT |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) ([copie](jackwener/OpenCLI/)) | Utiliser des sites web en ligne de commande avec OpenCLI | jakevin | 7 |  | Apache-2.0 |
+| [Melvynx/video-agent-skills](https://github.com/Melvynx/video-agent-skills) ([copie](Melvynx/video-agent-skills/)) | Écrire, monter et publier des vidéos courtes et longues | Melvyn Malherbe | 15 |  | MIT |
+| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) ([copie](milind-soni/OpenMausBot/)) | Skills du projet OpenMausBot | Milind Soni | 2 |  | Apache-2.0 |
+| [moazbuilds/claudeclaw](https://github.com/moazbuilds/claudeclaw) ([copie](moazbuilds/claudeclaw/)) | Skills et commandes de l’assistant ClaudeClaw | moaz | 3 | 10 | MIT |
+| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) ([copie](msitarzewski/agency-agents/)) | Une équipe complète d’agents spécialisés, par métier | Michael Sitarzewski |  | 273 | MIT |
+| [op7418/Youtube-clipper-skill](https://github.com/op7418/Youtube-clipper-skill) ([copie](op7418/Youtube-clipper-skill/)) | Découper une vidéo YouTube en extraits sous-titrés | 歸藏 (op7418) | 1 |  | MIT |
+| [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) ([copie](openai/codex-plugin-cc/)) | Appeler Codex depuis Claude Code | OpenAI | 3 | 9 | Apache-2.0 |
+| [openai/codex-security](https://github.com/openai/codex-security) ([copie](openai/codex-security/)) | Trouver, vérifier et corriger des failles | OpenAI | 28 |  | Apache-2.0 |
+| [openai/community-plugins](https://github.com/openai/community-plugins) ([copie](openai/community-plugins/)) | Extensions Codex proposées par la communauté | OpenAI | 32 |  | Apache-2.0 |
+| [openai/openai-agents-js](https://github.com/openai/openai-agents-js) ([copie](openai/openai-agents-js/)) | Méthodes de travail du SDK Agents en JavaScript | OpenAI | 15 |  | MIT |
+| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) ([copie](openai/openai-agents-python/)) | Méthodes de travail du SDK Agents en Python | OpenAI | 14 |  | MIT |
+| [openai/openai-codemod](https://github.com/openai/openai-codemod) ([copie](openai/openai-codemod/)) | Préparer et vérifier une grosse migration de code | OpenAI | 10 |  | Apache-2.0 |
+| [openai/openai-cookbook](https://github.com/openai/openai-cookbook) ([copie](openai/openai-cookbook/)) | Skills tirés des exemples d’OpenAI | OpenAI | 3 |  | MIT |
+| [openai/openai-developers-for-claude](https://github.com/openai/openai-developers-for-claude) ([copie](openai/openai-developers-for-claude/)) | Utiliser les produits OpenAI depuis Claude Code | OpenAI | 6 |  | Apache-2.0 |
+| [openai/skills](https://github.com/openai/skills) ([copie](openai/skills/)) | Catalogue de skills pour Codex | OpenAI, Notion, Vercel | 35 |  | Apache-2.0 / MIT |
+| [openai/symphony](https://github.com/openai/symphony) ([copie](openai/symphony/)) | Méthodes de travail du projet Symphony | OpenAI | 7 |  | Apache-2.0 |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) ([copie](openclaw/openclaw/)) | Méthodes de travail de l’équipe OpenClaw | OpenClaw Foundation | 32 |  | MIT |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) ([copie](paperclipai/paperclip/)) | Gérer des agents au travail, tests et relecture | Paperclip AI, avec Warp, Lauren Tan, OpenClaw | 82 | 3 | MIT |
+| [sapiom/sapiom-js](https://github.com/sapiom/sapiom-js) ([copie](sapiom/sapiom-js/)) | Skills des bibliothèques Sapiom | Sapiom | 2 |  | MIT |
+| [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) ([copie](VoltAgent/awesome-claude-code-subagents/)) | Grande collection de sous-agents pour Claude Code | VoltAgent |  | 168 | MIT |
+| [willibrandon/pixel-plugin](https://github.com/willibrandon/pixel-plugin) ([copie](willibrandon/pixel-plugin/)) | Dessiner en pixel art avec Aseprite | Brandon Williams | 4 | 5 | MIT |
+
+## Licences
+
+Ce dépôt n'a pas de licence à lui. Chaque dossier garde celle de son auteur, qui reste propriétaire de son travail. Les noms et les marques appartiennent à leurs propriétaires, qui ne sont pas liés à ce dépôt.
+
+## Demander un retrait
+
+Tu as écrit un de ces skills et tu veux qu'il soit retiré, ou que ton nom soit corrigé ? Ouvre une [issue](https://github.com/Liam-tech0/bibliotheque-skills/issues), je m'en occupe.
