@@ -1,0 +1,5 @@
+interface:
+  display_name: "VSL Cut Edit"
+  short_description: "Monter une VSL face caméra + diapos en coupes seules, chaque raccord vérifié"
+  brand_color: "#C2410C"
+  default_prompt: "Utilise $autonomous-vsl-cut-edit pour monter ma VSL en coupes seules : reprises et blancs retirés, chaque raccord vérifié, voix à -14 LUFS."

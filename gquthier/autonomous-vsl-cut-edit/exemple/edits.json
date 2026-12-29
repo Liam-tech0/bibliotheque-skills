@@ -1,0 +1,23 @@
+{
+ "_lisez_moi": "Exemple fictif. Temps en secondes de la SOURCE. Un retrait commence ~0,15 s après le dernier mot gardé et finit juste avant le mot repris : le silence restant fait le raccord.",
+ "debut": 0.45,
+ "fin": 50.3,
+ "retraits": [
+  [11.15, 12.70, "faux départ : « Et il faudra, »"],
+  [17.40, 19.45, "reprise : « Le programme dure, » (la 2e prise est la bonne)"],
+  [21.55, 22.33, "doublon : premier « Donc »"],
+  [26.65, 29.48, "reprise : « Ce que vous mangez compte, pardon, »"],
+  [32.70, 35.10, "annonce sans suite : « Regardez, je vous montre. » (aucune démo derrière)"],
+  [40.25, 40.95, "avalé par Whisper, trouvé en relecture par morceaux : « une vraie, une vraie » ; coupe du v au v"]
+ ],
+ "pauses": [
+  [44.97, 46.23, 0.6, "suspense avant le mot-clé"]
+ ],
+ "diapos_tenues": [
+  [7.90, 8.70, 7.80, "aller-retour de diapos → diapo tenue"],
+  [36.35, 37.70, 36.20, "fenêtre de l'enregistreur ouverte par erreur → diapo tenue"]
+ ],
+ "fondus": [
+  [40.95, 20]
+ ]
+}

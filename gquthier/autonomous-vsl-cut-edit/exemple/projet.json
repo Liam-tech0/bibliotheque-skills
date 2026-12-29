@@ -1,0 +1,39 @@
+{
+  "nom": "VSL d'une coach sportive, coupes seules (exemple fictif)",
+  "source": "media/prise-obs.mov",
+  "capture_hd": "media/ecran-hd.mov",
+  "montage": "edits.json",
+  "dossier_travail": "travail",
+  "sortie": "sorties/vsl-coach-coupes.mp4",
+  "sortie_169": "sorties/vsl-coach-16x9.mp4",
+  "fps": 30,
+  "langue": "fr",
+  "piste_son": 0,
+  "transcription": {
+    "mots": "faster-whisper",
+    "moteur": "whisper.cpp",
+    "second_moteur": "faster-whisper",
+    "invite_initiale": "Euh, ok, pardon, voilà, donc."
+  },
+  "blancs": {"seuil_db": -45, "min_s": 0.40, "garde_avant_s": 0.14, "garde_apres_s": 0.10},
+  "audio": {"lufs": -14, "true_peak": -1.5},
+  "image": {
+    "largeur": 1720,
+    "hauteur": 720,
+    "bulle": {"x": 1330, "y": 500, "l": 290, "h": 200},
+    "flous": [
+      {"x": 1110, "y": 20, "l": 220, "h": 18, "note": "événement d'agenda avec le nom d'un client dans la barre de menu"}
+    ],
+    "zone_diapos": {"x": 120, "y": 60, "l": 1100, "h": 420},
+    "zone_controle": {"x": 120, "y": 60, "l": 1100, "h": 420}
+  },
+  "encodage": {"crf": 17, "preset": "medium"},
+  "format_169": {
+    "largeur": 1920,
+    "hauteur": 1080,
+    "x0": 340,
+    "echelle_hd": 2,
+    "decalage_hd": [60, 40],
+    "retard_images": 1
+  }
+}
