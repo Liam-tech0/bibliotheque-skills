@@ -1,0 +1,32 @@
+{
+  "name": "hook-a",
+  "bed_volume": 0.07,
+  "beats": [
+    {"start": 0, "mode": "split", "punch": ["w:1"],
+     "card": {"type": "countup", "kicker": "Give me", "from": 0, "to": 3, "suffix": "months", "at": "w:1", "dur": 0.8, "tone": "blue",
+              "label": "to transform your business", "sub": "→ make it *AI first*", "sub_at": "w:9"}},
+    {"start": "w:12", "mode": "solo",
+     "card": {"type": "list", "kicker": "Your agents",
+              "rows": [{"text": "At home, +autonomous+", "tone": "green", "at": "w:16", "glow_at": "w:24"},
+                       {"text": "Rented _SaaS agents_ you pay for", "tone": "red", "at": "w:20", "strike_at": "w:23"}]}},
+    {"start": "w:26", "mode": "fullhim", "punch": ["w:27"],
+     "card": {"type": "chips", "chips": [{"text": "Publish *blog posts*", "at": "w:30"}, {"text": "New *ad creatives*", "at": "w:34"},
+                                          {"text": "Refresh *campaigns*", "at": "w:38"}, {"text": "Handle *support*", "at": "w:41"}]}},
+    {"start": "w:44", "mode": "split",
+     "card": {"type": "broll", "clip": "hero", "caption": "At home, with *your own process*", "caption_at": "w:47"}},
+    {"start": "w:50", "mode": "full",
+     "card": {"type": "takeover", "kicker": "We give you a huge", "word": "Shortcut.", "at": "w:53", "tone": "green"}},
+    {"start": "w:55", "mode": "split",
+     "card": {"type": "list", "kicker": "The shortcut",
+              "rows": [{"text": "*Marketing* skills", "at": "w:58"}, {"text": "*Sales* skills", "at": "w:60"},
+                       {"text": "+Already built+ by us", "tone": "green", "at": "w:63"}, {"text": "Installed for *your company*", "at": "w:66"}]}},
+    {"start": "w:70", "mode": "solo", "punch": ["w:71"],
+     "card": {"type": "countup", "kicker": "The plan", "from": 0, "to": 5, "suffix": "steps", "at": "w:71", "dur": 0.7, "tone": "blue",
+              "label": "ready to apply", "sub": "in *this video*", "sub_at": "w:76"}},
+    {"start": "w:80", "mode": "split", "punch": ["w:84"],
+     "card": {"type": "stamp", "kicker": "Rethink your company", "img": "00-hero", "stamp": "AI first", "tone": "blue", "at": "w:84",
+              "caption": "A massive edge for the *next 5 years*"}},
+    {"start": "w:90", "mode": "split", "punch": ["w:90"],
+     "card": {"type": "cta", "at": "w:90"}}
+  ]
+}

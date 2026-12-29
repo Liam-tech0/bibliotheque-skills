@@ -1,0 +1,24 @@
+{
+  "name": "Acme",
+  "domain": "acme.com",
+  "lang": "en",
+  "tokens": {
+    "accent": "#1a56c4", "navy": "#0e2f6e", "paper": "#f6f8fc", "ink": "#14203a", "muted": "#5c6b87",
+    "line": "#dde4f0", "panel": "#ffffff", "green": "#1f9d55", "red": "#d64545", "gold": "#e0a82e"
+  },
+  "grid": true,
+  "fonts": {
+    "serif": "Tinos", "sans": "Libre Franklin", "ui": "Libre Franklin",
+    "files": [
+      {"family": "Tinos", "file": "tinos-400-normal.woff2", "weight": 400, "style": "normal"},
+      {"family": "Tinos", "file": "tinos-700-normal.woff2", "weight": 700, "style": "normal"},
+      {"family": "Tinos", "file": "tinos-400-italic.woff2", "weight": 400, "style": "italic"},
+      {"family": "Libre Franklin", "file": "librefranklin-400-900-normal.woff2", "weight": "400 900", "style": "normal"}
+    ]
+  },
+  "logo_svg": "<svg viewBox=\"0 0 32 32\" width=\"72\" height=\"72\"><rect width=\"32\" height=\"32\" rx=\"6\" fill=\"#ffffff\"/><rect x=\"5\" y=\"5\" width=\"22\" height=\"22\" fill=\"#1a56c4\"/><rect x=\"13\" y=\"13\" width=\"6\" height=\"6\" fill=\"#ffffff\"/></svg>",
+  "cta": {"title": "Grow your business with *Acme*.", "offer": "Free audit — 5 questions, 40 seconds", "button": "Get my audit"},
+  "labels": {"before": "BEFORE", "after": "AFTER", "note": "4.8 / 5"},
+  "audio": {"bed_volume": 0.07, "sfx_scale": 1.0},
+  "captions": {"max_words": 3, "gap": 0.45, "size": 68}
+}

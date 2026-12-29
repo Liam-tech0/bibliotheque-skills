@@ -1,0 +1,21 @@
+{"name": "donne-moi-3-mois", "beats": [
+ {"start": 0, "mode": "split", "punch": ["w:1", "w:13"],
+  "card": {"type": "countup", "kicker": "PME 1–5 M€", "from": 0, "to": 3, "suffix": "mois", "at": "w:1", "dur": 0.8, "tone": "blue", "label": "pour transformer ta boîte", "sub": "→ la rendre *AI First*", "sub_at": "w:13"}},
+ {"start": "w:15", "mode": "split", "punch": ["w:20"],
+  "card": {"type": "countup", "kicker": "Ta PME aujourd'hui", "from": 1, "to": 5, "suffix": "M€", "at": "w:20", "dur": 1.0, "tone": "blue", "label": "de chiffre d'affaires", "sub": "complètement +pensée pour l'IA+", "sub_at": "w:31"}},
+ {"start": "w:35", "mode": "solo",
+  "card": {"type": "list", "kicker": "Tes agents IA", "rows": [{"text": "Chez toi, en +autonomie+", "tone": "green", "at": "w:41", "glow_at": "w:57"}, {"text": "Des agents _Limova_ payés sur internet", "tone": "red", "at": "w:48", "strike_at": "w:53"}]}},
+ {"start": "w:62", "mode": "fullhim", "punch": ["w:65"],
+  "card": {"type": "chips", "chips": [{"text": "Publier des *articles de blog*", "at": "w:70"}, {"text": "Nouvelles *créatives* publicité", "at": "w:79"}, {"text": "Renouveler tes *campagnes*", "at": "w:83"}, {"text": "Traiter ton *support*", "at": "w:87"}]}},
+ {"start": "w:90", "mode": "split",
+  "card": {"type": "broll", "clip": "pillars", "caption": "Chez toi, en local, avec *tes propres process*", "caption_at": "w:98"}},
+ {"start": "w:100", "mode": "full",
+  "card": {"type": "takeover", "kicker": "On va te donner un énorme", "word": "Raccourci.", "at": "w:107", "tone": "green"}},
+ {"start": "w:108", "mode": "split",
+  "card": {"type": "list", "kicker": "Le raccourci", "rows": [{"text": "Skills *marketing*", "at": "w:114"}, {"text": "Skills *sales*", "at": "w:116"}, {"text": "+Déjà réalisés+ chez nous", "tone": "green", "at": "w:120"}, {"text": "Implémentés pour *ta boîte*", "at": "w:123"}]}},
+ {"start": "w:129", "mode": "solo", "punch": ["w:130"],
+  "card": {"type": "countup", "kicker": "Le plan", "from": 0, "to": 5, "suffix": "étapes", "at": "w:130", "dur": 0.7, "tone": "blue", "label": "ultra applicables", "sub": "en cliquant sur *cette vidéo*", "sub_at": "w:138"}},
+ {"start": "w:154", "mode": "split", "punch": ["w:162"],
+  "card": {"type": "stamp", "kicker": "Repenser ta boîte", "img": "00-hero", "stamp": "AI First", "tone": "blue", "at": "w:162", "caption": "Un avantage énorme sur les *5 prochaines années*"}},
+ {"start": "w:175", "mode": "split", "punch": ["w:175"], "card": {"type": "cta", "at": "w:175"}}
+]}

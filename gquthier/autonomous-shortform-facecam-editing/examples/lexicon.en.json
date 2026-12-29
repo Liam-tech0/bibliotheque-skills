@@ -1,0 +1,6 @@
+{
+  "_doc": "Regexes (case-insensitive, full-word) that colour caption words. red = costs / pain / competitors, green = wins / gains, blue = CTA / product / brand. Add the brand's own vocabulary.",
+  "red":   ["dollars?", "\\$\\d+", "pay(ing|s|ed)?", "agenc(y|ies)", "freelancers?", "cost(s|ly)?", "spend(ing)?", "thousands?", "expensive", "software", "workflows?", "automations?", "problems?", "competitors?", "wasted?"],
+  "green": ["times", "more", "faster", "win(s|ning)?", "growth", "margins?", "save(d|s)?", "results?", "productivity", "better", "record", "shortcut", "edge", "autonomous", "local", "10", "100", "10,000", "1000", "huge", "free"],
+  "blue":  ["click\\w*", "tap", "link", "video", "below", "steps?", "months?", "agents?", "AI", "skills?", "context", "process", "3", "5", "audit"]
+}
