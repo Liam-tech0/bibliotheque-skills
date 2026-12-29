@@ -1,0 +1,7 @@
+{
+  "_note": "Copie locale de l'état des revues, recopiée depuis le CRM dans 07-transmission/revues.json. Exemple fictif.",
+  "proposition": {"version": 2, "decision": "valider", "commentaire": "Parfait."},
+  "finale": {"version": 1, "decision": "valider", "commentaire": ""},
+  "invitation_lancement": true,
+  "feu_vert": {"par": "Sam (fictif)", "role": "responsable_projet", "date": "2026-02-02"}
+}

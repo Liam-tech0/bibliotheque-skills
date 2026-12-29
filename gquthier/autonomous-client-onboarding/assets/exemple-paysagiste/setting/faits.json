@@ -1,0 +1,85 @@
+{
+  "_note": "Faits fictifs. statut : diffusable (l'agent peut le dire), a_valider (l'agent dit qu'il vérifie et prévient l'équipe), interne (jamais dans une réponse).",
+  "faits": [
+    {
+      "id": "F01",
+      "cle": "nom_public",
+      "texte": "Paysages Martin",
+      "source": "questionnaire:nom_public",
+      "statut": "diffusable",
+      "portee": "public"
+    },
+    {
+      "id": "F02",
+      "cle": "zone",
+      "texte": "Valbourg et 25 km autour",
+      "source": "questionnaire:zone",
+      "statut": "diffusable",
+      "portee": "public"
+    },
+    {
+      "id": "F03",
+      "cle": "prestations",
+      "texte": "création de jardins, terrasses bois et pierre, entretien annuel",
+      "source": "questionnaire:offre_publique",
+      "statut": "diffusable",
+      "portee": "public"
+    },
+    {
+      "id": "F04",
+      "cle": "premier_rdv",
+      "texte": "une visite conseil sur place d'environ une heure, puis un croquis envoyé ensuite",
+      "source": "questionnaire:premier_rdv",
+      "statut": "diffusable",
+      "portee": "public"
+    },
+    {
+      "id": "F05",
+      "cle": "visite_offerte",
+      "texte": "(contradiction entre le questionnaire et l'appel de vente)",
+      "source": "00-collecte/a-confirmer.md",
+      "statut": "a_valider",
+      "portee": "public"
+    },
+    {
+      "id": "F06",
+      "cle": "prix",
+      "texte": "chaque projet fait l'objet d'un devis sur mesure après la visite",
+      "source": "appel-onboarding",
+      "statut": "diffusable",
+      "portee": "public"
+    },
+    {
+      "id": "F07",
+      "cle": "horaires",
+      "texte": "du lundi au vendredi, en fin de journée",
+      "source": "questionnaire:responsable_rappel",
+      "statut": "diffusable",
+      "portee": "public"
+    },
+    {
+      "id": "F08",
+      "cle": "lien_reservation",
+      "texte": "(aucun calendrier raccordé)",
+      "source": "questionnaire:calendrier_lien",
+      "statut": "a_valider",
+      "portee": "public"
+    },
+    {
+      "id": "F09",
+      "cle": "responsable",
+      "texte": "Pierre Martin",
+      "source": "questionnaire:responsable_rappel",
+      "statut": "diffusable",
+      "portee": "public"
+    },
+    {
+      "id": "F10",
+      "cle": "budget_agence",
+      "texte": "Budget et rémunération de l'agence : voir le contrat",
+      "source": "contrat",
+      "statut": "interne",
+      "portee": "interne"
+    }
+  ]
+}

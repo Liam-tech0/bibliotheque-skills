@@ -1,0 +1,127 @@
+{
+  "_note": "Exemple entièrement fictif. Copiez ce fichier en config/onboarding.json (ignoré par git) et remplacez tout : agence, rôles, canaux, niches, questionnaires.",
+  "agence": {
+    "nom": "Agence Démo",
+    "signature": "L'équipe Agence Démo",
+    "registre": "vouvoiement, phrases calmes et précises, aucun superlatif"
+  },
+  "roles": {
+    "saisie_crm": "Camille (fictif)",
+    "invite_le_client": "Camille (fictif)",
+    "responsable_projet": "Sam (fictif)",
+    "feu_vert": ["responsable_projet", "direction"]
+  },
+  "canaux_internes": {
+    "leads": "#prospects-a-rappeler",
+    "projets": "#projets-clients",
+    "alertes": "#notifications",
+    "agent": "#agent-projets"
+  },
+  "canal_client_prefixe": "client-",
+  "commande_question": "/agent",
+  "envois_clients_actifs": false,
+  "facturation": {
+    "creer_facture_si_paiement_enregistre": false,
+    "retenir_mail_si_reference_facture_absente": true
+  },
+  "lancement": {
+    "duree_minutes": 30,
+    "variable_lien": "CALENDAR_LAUNCH_URL",
+    "objet": "présenter le travail préparé, donner ensemble le feu vert, remettre les accès et le suivi des demandes"
+  },
+  "revues": {
+    "proposition": {
+      "livrable": "Proposition de campagne",
+      "dossier": "03-proposition",
+      "apres_validation": "preparer_brouillon"
+    },
+    "finale": {
+      "livrable": "Campagne préparée (annonces, formulaire, agent de setting)",
+      "dossier": "05-annonces",
+      "apres_validation": "invitation_lancement"
+    }
+  },
+  "dossiers": [
+    "00-collecte",
+    "01-etudes-marche",
+    "02-veille-pub",
+    "02b-offre",
+    "03-proposition",
+    "04-vsl",
+    "05-annonces",
+    "06-setting",
+    "07-transmission"
+  ],
+  "livrables": {
+    "00-collecte": ["collecte.json", "etat-des-reponses.md", "a-confirmer.md"],
+    "01-etudes-marche": ["01-demande-et-conscience.md", "02-concurrence-et-parcours.md", "03-motivations-et-objections.md"],
+    "02-veille-pub": ["registre.csv", "analyse.md"],
+    "02b-offre": ["offre-diagnostic.md", "offre-reconstruite.md"],
+    "03-proposition": ["proposition.md"],
+    "04-vsl": ["decision.md"],
+    "05-annonces": ["pack-annonces.md", "campagne.json"],
+    "06-setting": ["faits.json", "fiches.json", "scenarios.json", "reprise-humaine.md"]
+  },
+  "documents_client": [
+    "03-proposition/proposition.md",
+    "04-vsl/script-v1.md",
+    "05-annonces/pack-annonces.md"
+  ],
+  "termes_internes": [
+    "honoraires",
+    "forfait agence",
+    "frais d'agence",
+    "marge agence",
+    "budget agence",
+    "commission agence"
+  ],
+  "colonnes_registre_pub": [
+    "marque", "page", "annonce", "lien", "format", "debut", "fin", "statut",
+    "angle", "accroche", "cta", "page_arrivee", "media", "date_collecte", "historique"
+  ],
+  "setting": {
+    "intentions_minimales": [
+      "decouverte", "deroule", "zone", "prix", "horaires", "objection",
+      "creneau", "refus", "humain", "hors_perimetre", "opposition", "confidentiel"
+    ],
+    "secteur_sante": false
+  },
+  "questionnaire_commun": [
+    {"id": "nom_public", "section": "identite", "libelle": "Nom affiché dans les annonces", "type": "texte", "obligatoire": true},
+    {"id": "service_prioritaire", "section": "identite", "libelle": "Service à mettre en avant en premier", "type": "texte", "obligatoire": true},
+    {"id": "zone", "section": "identite", "libelle": "Communes ou rayon desservis", "type": "texte", "obligatoire": true},
+    {"id": "registre", "section": "identite", "libelle": "Vouvoiement ou tutoiement avec vos clients", "type": "choix", "obligatoire": false},
+    {"id": "offre_publique", "section": "offre", "libelle": "Prestation réellement disponible pour un nouveau client", "type": "texte", "obligatoire": true},
+    {"id": "tarif_diffusable", "section": "offre", "libelle": "Tarif ou fourchette que l'on peut annoncer", "type": "texte", "obligatoire": false},
+    {"id": "premier_rdv", "section": "offre", "libelle": "Comment se passe le premier rendez-vous", "type": "texte", "obligatoire": true},
+    {"id": "premier_rdv_offert", "section": "offre", "libelle": "Le premier rendez-vous est-il offert ?", "type": "oui_non", "obligatoire": true},
+    {"id": "preuves", "section": "offre", "libelle": "Avis, réalisations, photos que l'on peut montrer (et droits)", "type": "texte", "obligatoire": false},
+    {"id": "public_cible", "section": "public", "libelle": "Qui sont vos meilleurs clients", "type": "texte", "obligatoire": true},
+    {"id": "objections", "section": "public", "libelle": "Ce qui fait hésiter vos prospects", "type": "texte", "obligatoire": false},
+    {"id": "concurrents", "section": "public", "libelle": "Concurrents que vos clients comparent avec vous", "type": "texte", "obligatoire": false},
+    {"id": "budget_media", "section": "acquisition", "libelle": "Budget publicitaire mensuel envisagé", "type": "texte", "obligatoire": false},
+    {"id": "capacite", "section": "acquisition", "libelle": "Nombre de rendez-vous que vous pouvez honorer par semaine", "type": "nombre", "obligatoire": true},
+    {"id": "calendrier_lien", "section": "traitement", "libelle": "Avez-vous un lien de réservation en ligne ?", "type": "oui_non", "obligatoire": true},
+    {"id": "lien_reservation", "section": "traitement", "libelle": "Lien de réservation", "type": "texte", "obligatoire": true, "condition": {"si": "calendrier_lien", "egal": "oui"}},
+    {"id": "responsable_rappel", "section": "traitement", "libelle": "Qui rappelle les demandes, et quand", "type": "texte", "obligatoire": true},
+    {"id": "logo", "section": "pieces", "libelle": "Logo", "type": "fichier", "obligatoire": false},
+    {"id": "photos", "section": "pieces", "libelle": "Photos de réalisations utilisables en publicité", "type": "fichier", "obligatoire": false}
+  ],
+  "niches": {
+    "paysagiste": {
+      "libelle": "Paysagistes",
+      "questions": [
+        {"id": "types_chantiers", "section": "offre", "libelle": "Types de chantiers acceptés (création, terrasse, entretien...)", "type": "texte", "obligatoire": true},
+        {"id": "saison_haute", "section": "acquisition", "libelle": "Mois où le carnet se remplit seul", "type": "texte", "obligatoire": false}
+      ]
+    },
+    "salle-de-sport": {
+      "libelle": "Salles de sport",
+      "questions": [
+        {"id": "formules", "section": "offre", "libelle": "Formules d'abonnement proposées", "type": "texte", "obligatoire": true},
+        {"id": "seance_essai", "section": "offre", "libelle": "Séance d'essai : déroulé et conditions", "type": "texte", "obligatoire": true},
+        {"id": "horaires", "section": "traitement", "libelle": "Horaires d'ouverture et de l'accueil", "type": "texte", "obligatoire": true}
+      ]
+    }
+  }
+}

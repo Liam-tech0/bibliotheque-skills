@@ -1,0 +1,422 @@
+{
+  "workspace": "agence-demo",
+  "roles_feu_vert": [
+    "responsable_projet",
+    "direction"
+  ],
+  "clients": {
+    "paysages-martin": {
+      "canal": "canal-paysages-martin",
+      "expediteur": "Sam (fictif)"
+    },
+    "salle-atlas": {
+      "canal": "canal-salle-atlas",
+      "expediteur": "Sam (fictif)"
+    }
+  },
+  "effets": [
+    {
+      "cle": "paysages-martin:paiement:paiement-fictif-001",
+      "type": "paiement_enregistre",
+      "client": "paysages-martin",
+      "statut": "observe",
+      "reference": "paiement-fictif-001",
+      "facture": null
+    },
+    {
+      "cle": "paysages-martin:alerte:facture",
+      "type": "notification",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "canal": "#notifications",
+      "texte": "Paiement reçu sans référence de facture : rattacher la facture existante, ne pas en créer."
+    },
+    {
+      "cle": "paysages-martin:fiche",
+      "type": "fiche_client",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "par": "Camille (fictif)"
+    },
+    {
+      "cle": "paysages-martin:canal",
+      "type": "canal_prive",
+      "client": "paysages-martin",
+      "statut": "prepare",
+      "canal": "canal-paysages-martin",
+      "nom": "client-paysages-martin",
+      "membres": [
+        "Sam (fictif)"
+      ],
+      "invitation_client": "manuelle"
+    },
+    {
+      "cle": "paysages-martin:accueil",
+      "type": "accueil",
+      "client": "paysages-martin",
+      "statut": "prepare",
+      "canal": "canal-paysages-martin",
+      "expediteur": "Sam (fictif)",
+      "niche": "paysagiste",
+      "lien": "{lien_personnel_questionnaire}"
+    },
+    {
+      "cle": "paysages-martin:mail_bienvenue:retenu",
+      "type": "mail_bienvenue",
+      "client": "paysages-martin",
+      "statut": "retenu",
+      "motif": "référence de facture absente"
+    },
+    {
+      "cle": "paysages-martin:notif:gagne",
+      "type": "notification",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "canal": "#projets-clients",
+      "texte": "Nouveau client : canal prêt, invitation à faire à la main."
+    },
+    {
+      "cle": "salle-atlas:fiche",
+      "type": "fiche_client",
+      "client": "salle-atlas",
+      "statut": "simule",
+      "par": "Camille (fictif)"
+    },
+    {
+      "cle": "salle-atlas:alerte:paiement",
+      "type": "notification",
+      "client": "salle-atlas",
+      "statut": "simule",
+      "canal": "#notifications",
+      "texte": "Opportunité gagnée sans paiement confirmé : canal en attente."
+    },
+    {
+      "cle": "salle-atlas:paiement:paiement-fictif-002",
+      "type": "paiement_enregistre",
+      "client": "salle-atlas",
+      "statut": "observe",
+      "reference": "paiement-fictif-002",
+      "facture": "facture-fictive-002"
+    },
+    {
+      "cle": "salle-atlas:canal",
+      "type": "canal_prive",
+      "client": "salle-atlas",
+      "statut": "prepare",
+      "canal": "canal-salle-atlas",
+      "nom": "client-salle-atlas",
+      "membres": [
+        "Sam (fictif)"
+      ],
+      "invitation_client": "manuelle"
+    },
+    {
+      "cle": "salle-atlas:alerte:niche",
+      "type": "notification",
+      "client": "salle-atlas",
+      "statut": "simule",
+      "canal": "#notifications",
+      "texte": "Niche absente ou non configurée : aucun questionnaire envoyé."
+    },
+    {
+      "cle": "paysages-martin:arrivee:invite-client-1",
+      "type": "arrivee_canal",
+      "client": "paysages-martin",
+      "statut": "observe",
+      "membre": "invite-client-1",
+      "compte_cree": false
+    },
+    {
+      "cle": "paysages-martin:mail_bienvenue",
+      "type": "mail_bienvenue",
+      "client": "paysages-martin",
+      "statut": "prepare",
+      "facture": "facture-fictive-001"
+    },
+    {
+      "cle": "appel:appel-sans-fiche:a_rattacher",
+      "type": "notification",
+      "client": null,
+      "statut": "simule",
+      "canal": "#notifications",
+      "texte": "Appel à rattacher (nom mentionné : Martin)."
+    },
+    {
+      "cle": "paysages-martin:tache:preparer_dossier:r1",
+      "type": "tache_agent",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "tache": "preparer_dossier",
+      "canal": "#agent-projets",
+      "appels": [
+        "appel-vente-1"
+      ]
+    },
+    {
+      "cle": "paysages-martin:publication:crm:r1",
+      "type": "publication_crm",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "revision": 1,
+      "reference": "doc-fictif-1",
+      "passage_partiel_assume": false
+    },
+    {
+      "cle": "paysages-martin:alerte:publication:git:r1",
+      "type": "notification",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "canal": "#notifications",
+      "texte": "Publication git de la révision 1 à reprendre (l'autre destination reste intacte)."
+    },
+    {
+      "cle": "paysages-martin:publication:git:r1",
+      "type": "publication_git",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "revision": 1,
+      "reference": "rev-fictive-1",
+      "passage_partiel_assume": false
+    },
+    {
+      "cle": "paysages-martin:notif:dossier:r1",
+      "type": "notification",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "canal": "#projets-clients",
+      "texte": "Dossier révision 1 publié (CRM et Git)."
+    },
+    {
+      "cle": "paysages-martin:revue:proposition:v1",
+      "type": "revue",
+      "client": "paysages-martin",
+      "statut": "prepare",
+      "canal": "canal-paysages-martin",
+      "expediteur": "Sam (fictif)",
+      "etape": "proposition",
+      "version": 1,
+      "document": "Proposition de campagne v1",
+      "texte": "Voici la proposition, la vidéo explique les choix.",
+      "video": "{lien_video_du_responsable}",
+      "boutons": [
+        "Je valide",
+        "Demander des modifications"
+      ]
+    },
+    {
+      "cle": "paysages-martin:notif:revue:proposition:v1",
+      "type": "notification",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "canal": "#projets-clients",
+      "texte": "Revue proposition v1 envoyée au client."
+    },
+    {
+      "cle": "paysages-martin:decision:proposition:v1",
+      "type": "decision",
+      "client": "paysages-martin",
+      "statut": "observe",
+      "etape": "proposition",
+      "version": 1,
+      "choix": "corriger",
+      "commentaire": "Mettre l'entretien annuel en avant plutôt que les terrasses."
+    },
+    {
+      "cle": "paysages-martin:tache:corriger:proposition:v1",
+      "type": "tache_agent",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "tache": "corriger_proposition",
+      "canal": "#agent-projets",
+      "version": 1
+    },
+    {
+      "cle": "paysages-martin:tache:integrer:appel-onboarding",
+      "type": "tache_agent",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "tache": "integrer_transcription",
+      "canal": "#agent-projets",
+      "revision": 2,
+      "appel": "appel-onboarding"
+    },
+    {
+      "cle": "paysages-martin:publication:crm:r2",
+      "type": "publication_crm",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "revision": 2,
+      "reference": "doc-fictif-2",
+      "passage_partiel_assume": false
+    },
+    {
+      "cle": "paysages-martin:publication:git:r2",
+      "type": "publication_git",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "revision": 2,
+      "reference": "rev-fictive-2",
+      "passage_partiel_assume": false
+    },
+    {
+      "cle": "paysages-martin:notif:dossier:r2",
+      "type": "notification",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "canal": "#projets-clients",
+      "texte": "Dossier révision 2 publié (CRM et Git)."
+    },
+    {
+      "cle": "paysages-martin:revue:proposition:v2",
+      "type": "revue",
+      "client": "paysages-martin",
+      "statut": "prepare",
+      "canal": "canal-paysages-martin",
+      "expediteur": "Sam (fictif)",
+      "etape": "proposition",
+      "version": 2,
+      "document": "Proposition de campagne v2",
+      "texte": "Version corrigée selon vos retours.",
+      "video": null,
+      "boutons": [
+        "Je valide",
+        "Demander des modifications"
+      ]
+    },
+    {
+      "cle": "paysages-martin:notif:revue:proposition:v2",
+      "type": "notification",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "canal": "#projets-clients",
+      "texte": "Revue proposition v2 envoyée au client."
+    },
+    {
+      "cle": "paysages-martin:decision:proposition:v2",
+      "type": "decision",
+      "client": "paysages-martin",
+      "statut": "observe",
+      "etape": "proposition",
+      "version": 2,
+      "choix": "valider",
+      "commentaire": "Parfait."
+    },
+    {
+      "cle": "paysages-martin:notif:decision:proposition:v2",
+      "type": "notification",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "canal": "#projets-clients",
+      "texte": "Proposition v2 validée par le client."
+    },
+    {
+      "cle": "paysages-martin:tache:brouillon:v2",
+      "type": "tache_agent",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "tache": "preparer_brouillon",
+      "canal": "#agent-projets",
+      "version": 2
+    },
+    {
+      "cle": "paysages-martin:brouillon:v2",
+      "type": "brouillon",
+      "client": "paysages-martin",
+      "statut": "prepare",
+      "version_proposition": 2,
+      "objets": [
+        {
+          "type": "campagne",
+          "nom": "Campagne test",
+          "statut": "PAUSED"
+        },
+        {
+          "type": "ensemble",
+          "nom": "Zone 25 km",
+          "statut": "PAUSED"
+        },
+        {
+          "type": "annonce",
+          "nom": "Entretien 30 s",
+          "statut": "PAUSED"
+        }
+      ],
+      "formulaire": "specification",
+      "interventions_manuelles": [
+        "Logique conditionnelle du formulaire à régler à la main dans l'outil publicitaire"
+      ]
+    },
+    {
+      "cle": "paysages-martin:revue:finale:v1",
+      "type": "revue",
+      "client": "paysages-martin",
+      "statut": "prepare",
+      "canal": "canal-paysages-martin",
+      "expediteur": "Sam (fictif)",
+      "etape": "finale",
+      "version": 1,
+      "document": "Campagne préparée v1",
+      "texte": "Tout est en pause, voici ce qui partira après votre accord.",
+      "video": "{lien_video_du_responsable}",
+      "boutons": [
+        "Je valide",
+        "Demander des modifications"
+      ]
+    },
+    {
+      "cle": "paysages-martin:notif:revue:finale:v1",
+      "type": "notification",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "canal": "#projets-clients",
+      "texte": "Revue finale v1 envoyée au client."
+    },
+    {
+      "cle": "paysages-martin:decision:finale:v1",
+      "type": "decision",
+      "client": "paysages-martin",
+      "statut": "observe",
+      "etape": "finale",
+      "version": 1,
+      "choix": "valider",
+      "commentaire": ""
+    },
+    {
+      "cle": "paysages-martin:notif:decision:finale:v1",
+      "type": "notification",
+      "client": "paysages-martin",
+      "statut": "simule",
+      "canal": "#projets-clients",
+      "texte": "Finale v1 validée par le client."
+    },
+    {
+      "cle": "paysages-martin:invitation_lancement",
+      "type": "invitation_lancement",
+      "client": "paysages-martin",
+      "statut": "prepare",
+      "canal": "canal-paysages-martin",
+      "expediteur": "Sam (fictif)",
+      "version": 1,
+      "duree_minutes": 30,
+      "lien": "{CALENDAR_LAUNCH_URL}"
+    },
+    {
+      "cle": "paysages-martin:contradiction:premier_rdv_offert",
+      "type": "contradiction_resolue",
+      "client": "paysages-martin",
+      "statut": "observe",
+      "question": "premier_rdv_offert",
+      "source": "réponse écrite du client dans son canal"
+    },
+    {
+      "cle": "paysages-martin:feu_vert",
+      "type": "feu_vert",
+      "client": "paysages-martin",
+      "statut": "observe",
+      "par": "Sam (fictif)",
+      "role": "responsable_projet",
+      "contradictions_ouvertes": 0,
+      "activation": "geste humain dans l'outil publicitaire"
+    }
+  ]
+}

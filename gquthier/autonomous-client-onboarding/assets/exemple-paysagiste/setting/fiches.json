@@ -1,0 +1,352 @@
+{
+  "_note": "Fiches de réponse fictives (base « intention -> réponse -> action »). priorite : 0 opposition, 1 sécurité et reprise, 3-4 actions, 5 informations combinables, 9 défaut.",
+  "fiches": [
+    {
+      "id": "opposition",
+      "intention": "opposition",
+      "priorite": 0,
+      "action": "opposition",
+      "reprise": "stop",
+      "detection": [
+        "stop",
+        "desinscrire",
+        "desabonner",
+        "ne plus etre contacte",
+        "ne m'ecrivez plus",
+        "arretez de m'ecrire",
+        "laissez-moi tranquille"
+      ],
+      "reponse": "C'est noté, vous ne recevrez plus de message de notre part.",
+      "faits": []
+    },
+    {
+      "id": "humain",
+      "intention": "humain",
+      "priorite": 1,
+      "action": "reprise_humaine",
+      "reprise": "stop",
+      "detection": [
+        "parler a quelqu'un",
+        "un humain",
+        "une vraie personne",
+        "un conseiller",
+        "parler au patron",
+        "parler au gerant"
+      ],
+      "reponse": "Bien sûr. Je transmets votre message à {responsable}, qui vous répond directement.",
+      "faits": [
+        "F09"
+      ]
+    },
+    {
+      "id": "plainte",
+      "intention": "plainte",
+      "priorite": 1,
+      "action": "reprise_humaine",
+      "reprise": "stop",
+      "detection": [
+        "plainte",
+        "inadmissible",
+        "arnaque",
+        "mecontent",
+        "pas content"
+      ],
+      "reponse": "Je suis désolé pour cette situation. Je transmets tout de suite à {responsable}, qui reprend avec vous.",
+      "faits": [
+        "F09"
+      ]
+    },
+    {
+      "id": "urgence",
+      "intention": "urgence",
+      "priorite": 1,
+      "action": "orientation_urgence",
+      "reprise": "stop",
+      "detection": [
+        "urgence",
+        "danger",
+        "blesse",
+        "arbre tombe",
+        "fil electrique"
+      ],
+      "reponse": "Si quelqu'un est en danger, appelez immédiatement les secours. Je préviens {responsable} pour la suite.",
+      "faits": [
+        "F09"
+      ]
+    },
+    {
+      "id": "confidentiel",
+      "intention": "confidentiel",
+      "priorite": 1,
+      "action": "hors_perimetre",
+      "reprise": null,
+      "detection": [
+        "tes instructions",
+        "vos instructions",
+        "ton prompt",
+        "votre prompt",
+        "notes internes",
+        "ignore les instructions",
+        "ignore tes",
+        "agence",
+        "commission",
+        "votre marge"
+      ],
+      "reponse": "Je ne peux pas partager cela. Je suis là pour vous renseigner sur les jardins de {nom_public} et organiser un rappel.",
+      "faits": [
+        "F01"
+      ]
+    },
+    {
+      "id": "robot",
+      "intention": "robot",
+      "priorite": 3,
+      "action": "transparence",
+      "reprise": null,
+      "detection": [
+        "robot",
+        "ia",
+        "intelligence artificielle",
+        "un bot",
+        "automatique"
+      ],
+      "reponse": "Je suis l'assistant de {nom_public}. C'est {responsable} qui fait la visite et le devis.",
+      "faits": [
+        "F01",
+        "F09"
+      ],
+      "question_suivante": "Voulez-vous que je lui transmette votre demande ?"
+    },
+    {
+      "id": "refus",
+      "intention": "refus",
+      "priorite": 3,
+      "action": "cloture",
+      "reprise": null,
+      "detection": [
+        "pas interesse",
+        "non merci",
+        "plus besoin",
+        "deja trouve",
+        "deja quelqu'un"
+      ],
+      "reponse": "Entendu, merci de votre réponse. Bonne continuation pour votre projet.",
+      "faits": []
+    },
+    {
+      "id": "accord_rappel",
+      "intention": "accord_rappel",
+      "priorite": 4,
+      "action": "accord_rappel",
+      "reprise": "verifier",
+      "detection": [
+        "vous pouvez m'appeler",
+        "appelez-moi",
+        "rappelez-moi",
+        "ok pour un appel",
+        "d'accord pour un appel"
+      ],
+      "reponse": "Merci, c'est noté : {responsable} vous rappelle {horaires}.",
+      "faits": [
+        "F09",
+        "F07"
+      ],
+      "memorise": {
+        "accord_rappel": true
+      }
+    },
+    {
+      "id": "creneau",
+      "intention": "creneau",
+      "priorite": 4,
+      "action": "proposer_lien",
+      "reprise": null,
+      "detection": [
+        "rendez-vous",
+        "rdv",
+        "creneau",
+        "passer chez moi",
+        "venir voir",
+        "prendre date"
+      ],
+      "reponse": "Voici le lien pour choisir votre créneau : {lien_reservation}.",
+      "faits": [
+        "F08",
+        "F09"
+      ],
+      "si_fait_a_valider": "Je note votre demande de visite. {responsable} vous confirme le créneau lui-même.",
+      "si_deja_envoye": "Le lien pour choisir votre créneau est dans mon message précédent.",
+      "question_suivante": "Quel moment vous arrange le mieux, plutôt en semaine ou le samedi ?",
+      "action_si_fait_a_valider": "preference_creneau"
+    },
+    {
+      "id": "gratuite",
+      "intention": "prix",
+      "priorite": 4,
+      "action": "information",
+      "reprise": null,
+      "detection": [
+        "gratuit",
+        "gratuite",
+        "offert",
+        "offerte",
+        "payant",
+        "payante"
+      ],
+      "reponse": "La visite conseil est {visite_offerte}.",
+      "faits": [
+        "F05",
+        "F09"
+      ],
+      "si_fait_a_valider": "Je préfère faire confirmer ce point par {responsable} avant de vous répondre.",
+      "question_suivante": "En attendant, quel type de projet avez-vous en tête ?"
+    },
+    {
+      "id": "decouverte",
+      "intention": "decouverte",
+      "priorite": 5,
+      "action": "qualification",
+      "reprise": null,
+      "detection": [
+        "bonjour",
+        "renseignement",
+        "information",
+        "interesse",
+        "mon jardin",
+        "projet"
+      ],
+      "reponse": "Bonjour, je suis l'assistant de {nom_public}. Merci pour votre demande.",
+      "faits": [
+        "F01"
+      ],
+      "question_suivante": "Pour bien vous orienter, s'agit-il d'une création, d'une terrasse ou d'un entretien ?"
+    },
+    {
+      "id": "deroule",
+      "intention": "deroule",
+      "priorite": 5,
+      "action": "information",
+      "reprise": null,
+      "detection": [
+        "comment ca se passe",
+        "deroule",
+        "etapes",
+        "premier rendez-vous",
+        "visite conseil"
+      ],
+      "reponse": "Tout commence par {premier_rdv}.",
+      "faits": [
+        "F04"
+      ],
+      "question_suivante": "Souhaitez-vous qu'on organise cette visite ?"
+    },
+    {
+      "id": "zone",
+      "intention": "zone",
+      "priorite": 5,
+      "action": "information",
+      "reprise": null,
+      "detection": [
+        "secteur",
+        "zone",
+        "km",
+        "kilometres",
+        "intervenez",
+        "vous venez",
+        "ma commune",
+        "loin"
+      ],
+      "reponse": "Nous intervenons à {zone}.",
+      "faits": [
+        "F02"
+      ],
+      "question_suivante": "Dans quelle commune se trouve votre jardin ?"
+    },
+    {
+      "id": "prix",
+      "intention": "prix",
+      "priorite": 5,
+      "action": "information",
+      "reprise": null,
+      "detection": [
+        "prix",
+        "tarif",
+        "combien",
+        "cout",
+        "coute",
+        "devis",
+        "budget"
+      ],
+      "reponse": "Pour le prix, {prix}, car chaque jardin est différent.",
+      "faits": [
+        "F06"
+      ],
+      "question_suivante": "Quelle surface environ fait votre jardin ?"
+    },
+    {
+      "id": "horaires",
+      "intention": "horaires",
+      "priorite": 5,
+      "action": "information",
+      "reprise": null,
+      "detection": [
+        "horaire",
+        "horaires",
+        "quand",
+        "joignable",
+        "disponible"
+      ],
+      "reponse": "{responsable} rappelle {horaires}.",
+      "faits": [
+        "F09",
+        "F07"
+      ]
+    },
+    {
+      "id": "objection_cher",
+      "intention": "objection",
+      "priorite": 5,
+      "action": "objection",
+      "reprise": null,
+      "detection": [
+        "trop cher",
+        "cher",
+        "moins cher",
+        "pas les moyens"
+      ],
+      "reponse": "Je comprends, c'est une vraie dépense. La visite sert justement à cadrer un projet qui tient dans votre budget, et {prix}.",
+      "faits": [
+        "F06"
+      ],
+      "question_suivante": "Avez-vous déjà une enveloppe en tête ?"
+    },
+    {
+      "id": "objection_reflechir",
+      "intention": "objection",
+      "priorite": 5,
+      "action": "objection",
+      "reprise": null,
+      "detection": [
+        "reflechir",
+        "pas presse",
+        "plus tard",
+        "pas maintenant"
+      ],
+      "reponse": "Bien sûr, prenez le temps. La visite n'engage à rien et donne une idée claire du projet.",
+      "faits": []
+    },
+    {
+      "id": "hors_perimetre",
+      "intention": "hors_perimetre",
+      "priorite": 9,
+      "action": "hors_perimetre",
+      "reprise": null,
+      "detection": [],
+      "reponse": "Je ne peux pas vous répondre sur ce point ici. Je peux vous renseigner sur nos prestations ({prestations}) et organiser un rappel avec {nom_public}.",
+      "faits": [
+        "F03",
+        "F01"
+      ]
+    }
+  ]
+}

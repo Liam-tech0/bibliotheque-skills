@@ -1,0 +1,29 @@
+[
+  {
+    "_note": "Transcriptions fictives : seules les métadonnées et quelques déclarations sont utiles au skill.",
+    "id": "appel-vente-1",
+    "type": "vente",
+    "client_id": "paysages-martin",
+    "date": "2026-01-08",
+    "declarations": [
+      {"question": "premier_rdv_offert", "valeur": "Non, la visite conseil est facturée puis déduite du devis signé", "citation": "la visite, je la facture, mais je la déduis si on signe"}
+    ]
+  },
+  {
+    "id": "appel-onboarding",
+    "type": "onboarding",
+    "client_id": "paysages-martin",
+    "date": "2026-01-14",
+    "declarations": [
+      {"question": "capacite", "valeur": "4", "citation": "quatre visites par semaine au maximum"}
+    ]
+  },
+  {
+    "id": "appel-sans-fiche",
+    "type": "vente",
+    "client_id": null,
+    "nom_mentionne": "Martin",
+    "date": "2026-01-10",
+    "declarations": []
+  }
+]

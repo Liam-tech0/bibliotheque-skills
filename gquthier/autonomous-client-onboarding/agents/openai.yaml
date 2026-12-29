@@ -1,0 +1,5 @@
+interface:
+  display_name: "Client Onboarding"
+  short_description: "From payment to launch call: client file, two reviews, ads paused until a human go-ahead"
+  brand_color: "#2F6B4F"
+  default_prompt: "Use $client-onboarding to onboard the client we just signed: questionnaire and call transcripts are in this folder. Produce the market studies, ad research, offer, campaign proposal, VSL decision, ad pack and setting agent, check the file, and tell me what must be confirmed with the client."

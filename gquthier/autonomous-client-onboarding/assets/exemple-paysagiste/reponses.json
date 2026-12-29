@@ -1,0 +1,37 @@
+{
+  "_note": "Réponses entièrement fictives d'un paysagiste fictif, dans une ville fictive.",
+  "client_id": "paysages-martin",
+  "niche": "paysagiste",
+  "questionnaire_version": "v3",
+  "soumis": true,
+  "progression_affichee": "100 %",
+  "lu_le": "2026-01-15",
+  "reponses": {
+    "nom_public": "Paysages Martin",
+    "service_prioritaire": "Création de jardin clé en main",
+    "zone": "Valbourg et 25 km autour",
+    "registre": "Vouvoiement",
+    "offre_publique": "Création de jardins, terrasses bois et pierre, entretien annuel",
+    "tarif_diffusable": "",
+    "premier_rdv": "Visite conseil sur place, environ une heure, croquis envoyé ensuite",
+    "premier_rdv_offert": "Oui",
+    "preuves": "Photos de 12 chantiers, avis en ligne, droits accordés pour les photos",
+    "public_cible": "Propriétaires de maisons avec jardin, souvent après un achat",
+    "objections": "Peur du dépassement de budget et des délais",
+    "concurrents": "Deux entreprises voisines et les jardineries qui posent",
+    "budget_media": "",
+    "capacite": "",
+    "calendrier_lien": "Non",
+    "responsable_rappel": "Le gérant, en fin de journée",
+    "types_chantiers": "Création, terrasses, clôtures végétales, entretien",
+    "saison_haute": "Mars à juin"
+  },
+  "masques": ["lien_reservation"],
+  "fichiers": {
+    "logo": {"nom": "logo.pdf", "disponible": false},
+    "photos": {"nom": "chantiers.zip", "disponible": true}
+  },
+  "supplementaires": {
+    "remarque_libre": "Je préfère qu'on parle de visite conseil plutôt que de devis."
+  }
+}
