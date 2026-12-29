@@ -4,6 +4,19 @@ Ces projets sont intéressants, mais leur contenu n'est pas recopié ici.
 
 | Projet | À quoi ça sert | Compte | Pourquoi un simple lien |
 |---|---|---|---|
+| [hippovlt/bibliotheque-des-skills](https://github.com/hippovlt/bibliotheque-des-skills) | Grande bibliothèque de skills classés par usage, rassemblée par Hippolyte Valet. Elle m’a fait découvrir plusieurs créateurs cités ici | [hippovlt](https://github.com/hippovlt) | Les textes de Hippolyte Valet et chaque skill ont leurs propres conditions : j’ai pris les skills ouverts chez leurs auteurs |
+| [hippovlt/agence-b2b-open-source](https://github.com/hippovlt/agence-b2b-open-source) | Équipe d’agents pour une agence | [hippovlt](https://github.com/hippovlt) | Son README dit qu’il adapte Company OS : la version de Gauthier Thiry est déjà présente ici |
+| [hippovlt/claude-setup](https://github.com/hippovlt/claude-setup) | Première installation de Claude Code, version prudente | [hippovlt](https://github.com/hippovlt) | Proche de claude-setup de Gauthier Thiry, déjà présent ici |
+| [remotion-dev/skills](https://github.com/remotion-dev/skills) | Créer des vidéos avec Remotion | [remotion-dev](https://github.com/remotion-dev) | Pas de licence trouvée dans le dépôt |
+| [AISTUDIOOSS/ai-studio-skills-gratuits](https://github.com/AISTUDIOOSS/ai-studio-skills-gratuits) | Montage vidéo : coupes, zooms, analyse de style | [AISTUDIOOSS](https://github.com/AISTUDIOOSS) | Pas de licence trouvée dans le dépôt |
+| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | Un agent qui fait ses expériences seul, toute la nuit | [karpathy](https://github.com/karpathy) | MIT annoncée dans le README, sans fichier de licence |
+| [karpathy/llm-council](https://github.com/karpathy/llm-council) | Faire répondre plusieurs IA puis comparer | [karpathy](https://github.com/karpathy) | Pas de licence trouvée dans le dépôt |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Films animés en code, 99 styles | [lemomo-ai](https://github.com/lemomo-ai) | Textes réservés à un usage non commercial (CC BY-NC 4.0) |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | Atelier de design avec des centaines de skills | [nexu-io](https://github.com/nexu-io) | Skills de dizaines d’auteurs, souvent réduits à un résumé : mieux vaut aller chez chacun |
+| [arla6ka/ai-video-prompts](https://github.com/arla6ka/ai-video-prompts) | Consignes des vidéos de @arlan.creatives | [arla6ka](https://github.com/arla6ka) | Met en scène des personnages qui appartiennent à d’autres |
+| [asmartbear/asb-skills](https://github.com/asmartbear/asb-skills) | Méthodes tirées des articles de A Smart Bear | [asmartbear](https://github.com/asmartbear) | Tiré d’articles et d’un livre de l’auteur (CC BY 4.0) |
+| [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Extensions officielles d’Anthropic par métier | [anthropics](https://github.com/anthropics) | Déjà installable en un clic depuis Claude, et rempli de skills de plusieurs éditeurs |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Relier un assistant à Blender | [ahujasid](https://github.com/ahujasid) | Un programme, pas un skill (licence GPL-3.0) |
 | [openai/plugins](https://github.com/openai/plugins) | Extensions Codex de nombreux éditeurs (Supabase, Vercel, Stripe, Shopify, Zoom…) | [openai](https://github.com/openai) | Pas de licence commune ; chaque extension a la sienne, souvent sans texte de licence joint |
 | [openai/skills](https://github.com/openai/skills/tree/main/skills/.curated) | Huit skills Figma du catalogue d’OpenAI (créateur : Figma) | [openai](https://github.com/openai) | Conditions propres à Figma |
 | [openai/role-specific-plugins](https://github.com/openai/role-specific-plugins) | Modèles d’extensions Codex par métier | [openai](https://github.com/openai) | Pas de licence trouvée dans le dépôt |
@@ -40,4 +53,5 @@ Ces projets sont intéressants, mais leur contenu n'est pas recopié ici.
 Quelques skills précis ont aussi été laissés chez leur auteur :
 
 - treize skills de [garrytan/gskills](https://github.com/garrytan/gskills) qui résument des livres techniques du commerce ;
-- le skill PowerPoint présent dans CLAWG, dont la licence est réservée par Anthropic.
+- le skill PowerPoint présent dans CLAWG, dont la licence est réservée par Anthropic ;
+- `scenario-moderation` de [scenario-labs/skills](https://github.com/scenario-labs/skills), qui explique comment réagir à un refus de modération.

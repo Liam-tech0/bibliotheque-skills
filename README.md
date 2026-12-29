@@ -4,8 +4,8 @@
 
 Un skill est un mode d'emploi que Claude Code, Codex ou un autre assistant lit pour bien faire une tâche. Un agent est un rôle prêt à l'emploi, avec ses consignes.
 
-- 1 078 skills et 555 agents ou commandes, tirés de 81 dépôts : le [catalogue](catalogue/README.md) les liste un par un
-- 32 projets cités en lien seulement, parce que leur licence, leur taille ou leur format ne permet pas une copie propre : [LIENS.md](LIENS.md)
+- 1 492 skills et 558 agents ou commandes, tirés de 100 dépôts : le [catalogue](catalogue/README.md) les liste un par un
+- 45 projets cités en lien seulement, parce que leur licence, leur taille ou leur format ne permet pas une copie propre : [LIENS.md](LIENS.md)
 
 ## Trouver l'origine d'un skill
 
@@ -15,7 +15,7 @@ Les fichiers sont ceux des auteurs, sans changement de contenu. Seuls certains n
 
 ## Avant d'utiliser un skill
 
-Je n'ai pas testé ces skills. Ils sont lus par ton assistant et certains contiennent des scripts. Lis le fichier `SKILL.md` et les scripts avant de t'en servir, et ne mets jamais une clé dans ces fichiers.
+Je n'ai pas testé ces skills. Ils sont lus par ton assistant et certains contiennent des scripts. Quelques-uns lancent même un assistant sans demander d'autorisation. Lis le fichier `SKILL.md` et les scripts avant de t'en servir, et ne mets jamais une clé dans ces fichiers.
 
 J'ai retiré les outils que j'ai repérés qui se cachent des protections des sites, reprennent les cookies du navigateur ou montent des fiches sur des personnes. S'il en reste, dis-le-moi.
 
@@ -73,8 +73,14 @@ J'ai retiré les outils que j'ai repérés qui se cachent des protections des si
 | [AgriciDaniel/web-mcp](https://github.com/AgriciDaniel/web-mcp) ([copie](AgriciDaniel/web-mcp/)) | Décider si un site doit proposer des outils aux agents IA | Daniel Agrici | 1 |  | MIT |
 | [AgriciDaniel/you2betoblog](https://github.com/AgriciDaniel/you2betoblog) ([copie](AgriciDaniel/you2betoblog/)) | Transformer une vidéo YouTube en article | Daniel Agrici | 1 | 2 | MIT |
 | [AgriciDaniel/youtube-scout](https://github.com/AgriciDaniel/youtube-scout) ([copie](AgriciDaniel/youtube-scout/)) | Rechercher et classer des vidéos YouTube sur un sujet | Daniel Agrici | 1 |  | MIT |
+| [alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) ([copie](alchaincyf/huashu-art-motion/)) | Animations dans trente-cinq styles artistiques (en chinois) | 花叔 (alchaincyf) | 1 |  | MIT |
 | [alibaba/page-agent](https://github.com/alibaba/page-agent) ([copie](alibaba/page-agent/)) | Skills du projet Page Agent, qui pilote une page web | Alibaba | 5 |  | MIT |
+| [anthropics/launch-your-agent](https://github.com/anthropics/launch-your-agent) ([copie](anthropics/launch-your-agent/)) | Passer d’une idée à un premier agent en ligne chez Claude | Anthropic | 2 |  | Apache-2.0 |
+| [arla6ka/design.how](https://github.com/arla6ka/design.how) ([copie](arla6ka/design.how/)) | Systèmes de design, relecture d’écrans et effets visuels | Arlan Marat | 85 |  | MIT |
+| [arla6ka/roblox-reels-skill](https://github.com/arla6ka/roblox-reels-skill) ([copie](arla6ka/roblox-reels-skill/)) | Vidéos avec un personnage façon Roblox (service Everygen) | Arlan Marat | 1 |  | MIT |
+| [blader/humanizer](https://github.com/blader/humanizer) ([copie](blader/humanizer/)) | Retirer d’un texte les tournures qui font IA | Siqi Chen | 1 |  | MIT |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) ([copie](coreyhaines31/marketingskills/)) | Marketing : textes, lancement, e-mails, référencement, inscription | Corey Haines | 53 |  | MIT |
+| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) ([copie](EL4CTEO/blender-skills/)) | Créer, animer et rendre des scènes 3D dans Blender | EL4CTEO | 28 |  | MIT |
 | [elie222/rakazo](https://github.com/elie222/rakazo) ([copie](elie222/rakazo/)) | Méthodes de travail du projet Rakazo : interface, tests, versions | Elie Steinbock | 7 |  | Apache-2.0 |
 | [garrytan/gbrain](https://github.com/garrytan/gbrain) ([copie](garrytan/gbrain/)) | Mémoire et base de connaissances pour agents | Garry Tan | 82 |  | MIT |
 | [garrytan/gskills](https://github.com/garrytan/gskills) ([copie](garrytan/gskills/)) | Skills personnels variés : recherche, documents, conception, vérification | Garry Tan | 164 |  | MIT |
@@ -83,11 +89,21 @@ J'ai retiré les outils que j'ai repérés qui se cachent des protections des si
 | [Grominet95/jarvis-OS](https://github.com/Grominet95/jarvis-OS) ([copie](Grominet95/jarvis-OS/)) | Skill tiré d’un assistant personnel | Barth | 1 |  | AGPL-3.0 |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ([copie](heygen-com/hyperframes/)) | Créer des vidéos à partir de HTML | HeyGen | 16 |  | Apache-2.0 |
 | [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) ([copie](higgsfield-ai/skills/)) | Images et vidéos avec le service payant Higgsfield | Higgsfield AI | 9 |  | MIT |
+| [ifBars/blender-agent-studio](https://github.com/ifBars/blender-agent-studio) ([copie](ifBars/blender-agent-studio/)) | Piloter Blender avec un assistant (treize skills en un) | Bars | 1 |  | MIT |
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) ([copie](jackwener/OpenCLI/)) | Utiliser des sites web en ligne de commande avec OpenCLI | jakevin | 7 |  | Apache-2.0 |
+| [Liamrjohnston/ai-video-editor-v2](https://github.com/Liamrjohnston/ai-video-editor-v2) ([copie](Liamrjohnston/ai-video-editor-v2/)) | Couper, sous-titrer et sonoriser une vidéo face caméra | Liam Johnston | 3 |  | MIT |
+| [Liamrjohnston/follow-up-master-skill](https://github.com/Liamrjohnston/follow-up-master-skill) ([copie](Liamrjohnston/follow-up-master-skill/)) | Relancer un contact qui ne répond plus | Liam Johnston | 1 |  | MIT |
+| [Liamrjohnston/hook-master-skill](https://github.com/Liamrjohnston/hook-master-skill) ([copie](Liamrjohnston/hook-master-skill/)) | Critiquer et améliorer l’accroche d’une vidéo courte | Liam Johnston | 9 |  | MIT |
+| [Liamrjohnston/landing-page-master-skill](https://github.com/Liamrjohnston/landing-page-master-skill) ([copie](Liamrjohnston/landing-page-master-skill/)) | Contrôler et corriger une page de vente | Liam Johnston | 1 |  | MIT |
+| [Liamrjohnston/offer-master-skill](https://github.com/Liamrjohnston/offer-master-skill) ([copie](Liamrjohnston/offer-master-skill/)) | Revoir une offre qui ne se vend pas | Liam Johnston | 8 |  | MIT |
+| [Liamrjohnston/price-master-skill](https://github.com/Liamrjohnston/price-master-skill) ([copie](Liamrjohnston/price-master-skill/)) | Augmenter ses prix sans perdre les bons clients | Liam Johnston | 1 |  | MIT |
+| [Liamrjohnston/referral-master-skill](https://github.com/Liamrjohnston/referral-master-skill) ([copie](Liamrjohnston/referral-master-skill/)) | Obtenir des recommandations de ses clients | Liam Johnston | 1 |  | MIT |
+| [Liamrjohnston/scriptwriting-gates](https://github.com/Liamrjohnston/scriptwriting-gates) ([copie](Liamrjohnston/scriptwriting-gates/)) | Écrire et contrôler un script vidéo en plusieurs étapes | Liam Johnston | 1 |  | MIT |
 | [Melvynx/video-agent-skills](https://github.com/Melvynx/video-agent-skills) ([copie](Melvynx/video-agent-skills/)) | Écrire, monter et publier des vidéos courtes et longues | Melvyn Malherbe | 15 |  | MIT |
 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) ([copie](milind-soni/OpenMausBot/)) | Skills du projet OpenMausBot | Milind Soni | 2 |  | Apache-2.0 |
 | [moazbuilds/claudeclaw](https://github.com/moazbuilds/claudeclaw) ([copie](moazbuilds/claudeclaw/)) | Skills et commandes de l’assistant ClaudeClaw | moaz | 3 | 10 | MIT |
 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) ([copie](msitarzewski/agency-agents/)) | Une équipe complète d’agents spécialisés, par métier | Michael Sitarzewski |  | 273 | MIT |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ([copie](nextlevelbuilder/ui-ux-pro-max-skill/)) | Choisir styles, couleurs et règles d’interface | Next Level Builder | 7 | 3 | MIT / MIT annoncée, avec un texte Apache-2.0 (voir SOURCE.md) |
 | [op7418/Youtube-clipper-skill](https://github.com/op7418/Youtube-clipper-skill) ([copie](op7418/Youtube-clipper-skill/)) | Découper une vidéo YouTube en extraits sous-titrés | 歸藏 (op7418) | 1 |  | MIT |
 | [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) ([copie](openai/codex-plugin-cc/)) | Appeler Codex depuis Claude Code | OpenAI | 3 | 9 | Apache-2.0 |
 | [openai/codex-security](https://github.com/openai/codex-security) ([copie](openai/codex-security/)) | Trouver, vérifier et corriger des failles | OpenAI | 28 |  | Apache-2.0 |
@@ -102,7 +118,10 @@ J'ai retiré les outils que j'ai repérés qui se cachent des protections des si
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) ([copie](openclaw/openclaw/)) | Méthodes de travail de l’équipe OpenClaw | OpenClaw Foundation | 32 |  | MIT |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) ([copie](paperclipai/paperclip/)) | Gérer des agents au travail, tests et relecture | Paperclip AI, avec Warp, Lauren Tan, OpenClaw | 82 | 3 | MIT |
 | [sapiom/sapiom-js](https://github.com/sapiom/sapiom-js) ([copie](sapiom/sapiom-js/)) | Skills des bibliothèques Sapiom | Sapiom | 2 |  | MIT |
+| [scenario-labs/skills](https://github.com/scenario-labs/skills) ([copie](scenario-labs/skills/)) | Images, vidéos, son, 3D et moteurs de jeu (service Scenario pour une partie) | Scenario | 261 |  | MIT |
+| [typesafe-ai/skills](https://github.com/typesafe-ai/skills) ([copie](typesafe-ai/skills/)) | Construire avec l’API de TypeSafe | TypeSafe AI | 1 |  | MIT |
 | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) ([copie](VoltAgent/awesome-claude-code-subagents/)) | Grande collection de sous-agents pour Claude Code | VoltAgent |  | 168 | MIT |
+| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) ([copie](wheresryan22/anatomy/)) | Illustrations animées en 3D isométrique de machines | Ryan (wheresryan22) | 1 |  | MIT |
 | [willibrandon/pixel-plugin](https://github.com/willibrandon/pixel-plugin) ([copie](willibrandon/pixel-plugin/)) | Dessiner en pixel art avec Aseprite | Brandon Williams | 4 | 5 | MIT |
 
 ## Licences
