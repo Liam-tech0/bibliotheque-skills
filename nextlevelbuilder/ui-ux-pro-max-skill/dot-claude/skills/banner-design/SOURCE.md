@@ -1,0 +1,13 @@
+# Source
+
+- Créateur : Next Level Builder (auteur indiqué dans le fichier : claudekit)
+- Compte GitHub : https://github.com/nextlevelbuilder
+- Dépôt : https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- Lien exact : https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6/.claude/skills/banner-design
+- Commit : `c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6`
+- Licence : MIT
+- Copyright : Copyright (c) 2024 Next Level Builder
+- Récupéré le : 29/12/2026
+- Modifications : rien
+
+Liam Abraham n’a pas écrit ce skill, il l’a seulement rangé ici.
