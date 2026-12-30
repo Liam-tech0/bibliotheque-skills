@@ -1,6 +1,24 @@
+[Retour à la table](../README.md)
+
 # Catalogue
 
-Un fichier par compte GitHub. Aucun de ces skills n'est de moi : le créateur et la source sont sur chaque ligne.
+Aucun de ces skills n'est de moi : le créateur et la source sont sur chaque ligne.
+
+## Par thème
+
+| Thème | Ce qu'on y trouve | Dépôts |
+|---|---|---:|
+| [Vidéo et shorts](theme-video.md) | Couper, sous-titrer, écrire un script, trouver une accroche | 16 |
+| [Image, 3D et design](theme-image.md) | Écrans, illustrations, Blender, pixel art, musique | 12 |
+| [Pub et vente](theme-vente.md) | Campagnes, offres, prix, pages de vente, suivi client | 13 |
+| [Textes et référencement](theme-textes.md) | Articles, e-mails, profils, stories, présence sur Google | 12 |
+| [Code](theme-code.md) | Relire, tester, sécuriser et mettre en ligne | 9 |
+| [Agents](theme-agents.md) | Les construire, les cadrer, les faire travailler ensemble | 18 |
+| [Codex et OpenAI](theme-codex.md) | Les skills publiés par OpenAI | 10 |
+| [Notes et recherche](theme-recherche.md) | Étudier un marché, apprendre, garder ses notes au clair | 6 |
+| [Grandes collections](theme-collections.md) | Un peu de tout, par centaines | 4 |
+
+## Par créateur
 
 | Compte | Skills | Agents |
 |---|---:|---:|
