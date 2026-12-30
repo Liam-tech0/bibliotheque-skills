@@ -1,6 +1,13 @@
-# Bibliothèque de skills
+<br><br><br><br>
 
-**Je n'ai créé aucun de ces skills.** Je les ai trouvés sur GitHub et rangés ici. Chaque créateur est cité, avec le lien vers son dépôt. Si un skill te sert, va mettre une étoile chez la personne qui l'a écrit.
+<h1 align="center">Régalez-vous.</h1>
+
+<p align="center">
+Je vous ai fait un repo avec tous les meilleurs skills que j'ai trouvés.<br>
+Ce ne sont pas les miens : chaque créateur est cité.
+</p>
+
+<br><br><br><br>
 
 Un skill est un mode d'emploi que Claude Code, Codex ou un autre assistant lit pour bien faire une tâche. Un agent est un rôle prêt à l'emploi, avec ses consignes.
 
@@ -10,6 +17,8 @@ Un skill est un mode d'emploi que Claude Code, Codex ou un autre assistant lit p
 ## Trouver l'origine d'un skill
 
 Chaque dossier contient un `SOURCE.md` : créateur, compte GitHub, lien exact, numéro de commit, licence, date et modifications. La licence d'origine est à la racine du dossier de chaque dépôt.
+
+Si un skill te sert, va mettre une étoile chez la personne qui l'a écrit.
 
 Les fichiers sont ceux des auteurs, sans changement de contenu. Seuls certains noms changent, pour qu'un assistant ne les charge pas tout seul : un nom qui commence par un point commence ici par `dot-` (`.claude` devient `dot-claude`), et `CLAUDE.md` ou `AGENTS.md` devient `CLAUDE.source.md` ou `AGENTS.source.md`. Les images, les gros fichiers et la plupart des tests restent chez l'auteur. Un skill qui en dépend s'installe mieux depuis son dépôt d'origine.
 
