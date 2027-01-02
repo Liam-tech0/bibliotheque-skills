@@ -43,6 +43,10 @@ Tu cherches un nom précis ? Tout est listé, créateur par créateur, dans le [
 | Créer une scène 3D dans Blender | [blender-skills](skills/EL4CTEO/blender-skills), par EL4CTEO |
 | Relire du code avant de le mettre en ligne | [review](skills/garrytan/gstack/review), par Garry Tan |
 
+## Mon agent
+
+Celui-là, je l'ai créé. [Margaux](agents/margaux) prépare le marketing d'un lancement : positionnement, textes, offre, campagne. Elle s'appuie sur sept skills de [wondelai](https://github.com/wondelai/skills), un par livre de marketing.
+
 ## Se servir
 
 Le mieux est de passer par le dépôt de l'auteur : tu auras les images et les mises à jour. Son lien est dans le fichier `SOURCE.md` de chaque dossier.
